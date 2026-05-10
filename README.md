@@ -128,7 +128,7 @@ jupyter notebook Notebook/analysis.ipynb
 
 **Divya Konnur**
 - 🔗 [GitHub](https://github.com/Divyakonnur25)
-- 💼 [LinkedIn](https://www.linkedin.com/in/divyakonnur25) *(update with your actual LinkedIn URL)*
+- 💼 [LinkedIn]([https://www.linkedin.com/in/divyakonnur25](https://www.linkedin.com/in/divya-konnur-4982a3345?utm_source=share_via&utm_content=profile&utm_medium=member_android)) 
 
 ---
 
